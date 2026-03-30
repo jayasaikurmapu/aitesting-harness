@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is Redis?",
+    "expected_answer": "Redis is an in-memory data store used as a cache or database.",
+    "context": "Redis is often used for caching and fast data retrieval."
+  },
+  {
+    "question": "What is Celery?",
+    "expected_answer": "Celery is a distributed task queue used for background jobs.",
+    "context": "Celery helps run asynchronous tasks in Python."
+  }
+]

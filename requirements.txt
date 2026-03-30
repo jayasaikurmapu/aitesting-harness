@@ -1,0 +1,3 @@
+google-generativeai
+deepeval
+python-dotenv
